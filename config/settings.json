@@ -1,0 +1,19 @@
+{
+  "execution": {
+    "mode": "sequential",
+    "browserMode": "headless"
+  },
+  "convertApi": {
+    "baseUrl": "https://v2.convertapi.com",
+    "secret": "YOUR_CONVERTAPI_SECRET_HERE"
+  },
+  "saucedemo": {
+    "baseUrl": "https://www.saucedemo.com",
+    "username": "standard_user",
+    "password": "secret_sauce"
+  },
+  "testData": {
+    "uiResultsFile": "test-data/ui-results.json",
+    "downloadDir": "test-data/downloads"
+  }
+}
